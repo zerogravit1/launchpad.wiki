@@ -1,6 +1,17 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1><span>North Star — Evidence-Driven Software Validation</span></h1><h2><span>Vision</span></h2><p><strong><span>Enable engineering teams to make informed validation decisions using evidence of what changed, how software is actually used, what could be affected, and what has already been tested.</span></strong></p><p><span>Move beyond executing predefined test suites toward continuously understanding application behavior, coverage, risk, and release readiness.</span></p><p><span>The goal is not simply to run more tests or run them faster. It is to execute the </span><strong><span>right validations, at the right time, for defensible reasons</span></strong><span>, while identifying risks that existing tests cannot address.</span></p><h2><span>How Each Product Contributes</span></h2><p><span>The platform consists of four complementary capabilities. Each project provides independent value while contributing to a broader evidence-driven validation strategy.</span></p>
+# North Star — Evidence-Driven Software Validation
+
+## Vision
+
+Enable engineering teams to make informed validation decisions using evidence of what changed, how software is actually used, what could be affected, and what has already been tested.
+
+Move beyond executing predefined test suites toward continuously understanding application behavior, coverage, risk, and release readiness.
+
+The goal is not simply to run more tests or run them faster. It is to execute the **right validations, at the right time, for defensible reasons**, while identifying risks that existing tests cannot address.
+
+## How Each Product Contributes
+
+The platform consists of four complementary capabilities. Each project provides independent value while contributing to a broader evidence-driven validation strategy.
+
 Product | Responsibility | Contribution to the North Star
 -- | -- | --
 Forge | Validation orchestration, execution, coverage, and test selection | Understands application capabilities, source changes, test coverage, and validation relationships. Selects and executes relevant tests.
@@ -8,6 +19,121 @@ Shipweard | Execution and system observability | Provides behavioral and operati
 Atticus | Dependency control and simulation | Makes difficult, unreliable, or otherwise inaccessible application conditions reproducible and testable.
 Tun | Resource discovery and lifecycle management | Ensures the resources and environments needed for validation are available and appropriately configured.
 
-<p><span>These capabilities are complementary, not mandatory dependencies. Each should remain useful independently.</span></p><h2><span>What Success Looks Like</span></h2><p><span>Imagine a developer submits a pull request.</span></p><p><span>Instead of CI simply running a static collection of tests, Forge can eventually answer:</span></p><h3><span>What changed?</span></h3><p><span>Three application components and two shared dependencies were modified.</span></p><h3><span>What could be affected?</span></h3><p><span>Seven business capabilities are potentially impacted, including two indirectly affected workflows.</span></p><h3><span>What do users actually exercise?</span></h3><p><span>Production evidence identifies heavily used application paths, operational characteristics, and usage patterns.</span></p><h3><span>What validation exists?</span></h3><p><span>Thirty-four tests provide validation across six of the seven potentially affected business capabilities.</span></p><h3><span>What's missing?</span></h3><p><span>One business-critical path lacks automated validation coverage.</span></p><h3><span>What should execute?</span></h3><p><span>Forge produces a selected validation plan with an explanation for each included test, relevant exclusions, and identified coverage gaps.</span></p><h3><span>What happened?</span></h3><p><span>Shipweard provides correlated execution and system evidence, connecting test actions to application and infrastructure behavior.</span></p><h3><span>How is this presented?</span></h3><p><span>Forge's graphical interface makes relationships between application capabilities, changes, usage, validation, and evidence visible.</span></p><p><span>Engineers should not need to reconstruct these relationships manually across repositories, test reports, CI pipelines, and observability platforms.</span></p><h2><span>Guiding Principles</span></h2><h3><span>1. Evidence Over Assumptions</span></h3><p><span>Validation priorities should be informed by observable system behavior, source changes, operational risk, and historical evidence.</span></p><p><span>Application usage should be measured rather than assumed.</span></p><p><span>However, usage frequency alone does not determine importance. Rarely executed but business-critical operations must remain visible in the validation strategy.</span></p><h3><span>2. Test Selection Is Not Test Reduction</span></h3><p><span>The objective is better-informed validation, not necessarily shorter execution times.</span></p><p><span>Evidence may indicate that additional testing is necessary, that coverage is insufficient, or that a build should not advance.</span></p><p><span>Performance improvements are beneficial, but confidence and risk visibility remain the primary objectives.</span></p><h3><span>3. Explainable Decisions</span></h3><p><span>Forge must be able to explain why validation was selected, why other validation was excluded, and what uncertainty remains.</span></p><p><span>Test selection should never become an opaque decision that engineering teams cannot inspect or challenge.</span></p><h3><span>4. Independent Capabilities</span></h3><p><span>Forge, Shipweard, Atticus, and Tun must remain independently useful.</span></p><p><span>Integration should improve the validation experience without forcing teams to adopt the entire ecosystem.</span></p><h3><span>5. Progressive Complexity</span></h3><p><span>Simple workflows should remain simple.</span></p><p><span>A developer executing a small test suite should not need to understand resource allocation, dependency simulation, or distributed observability.</span></p><p><span>Advanced capabilities should become available as validation requirements evolve.</span></p><p><strong><span>Adding a capability must remove more complexity than it introduces.</span></strong></p><h3><span>6. Traceability and Coverage</span></h3><p><span>Validation should be linked to application capabilities, components, requirements, changes, executions, and supporting evidence.</span></p><p><span>Coverage should represent what is understood and validated, not merely the number of tests executed or lines of code exercised.</span></p><h3><span>7. Reproducibility and Usability</span></h3><p><span>A successful validation workflow should be demonstrable, documented, and reproducible by someone other than its author.</span></p><p><span>The platform should reduce the effort required to establish, execute, diagnose, and maintain meaningful validation.</span></p><h2><span>Long-Term Objective</span></h2><p><span>Transform software validation from a largely static collection of tests into an </span><strong><span>evidence-driven process that continuously connects software changes, real-world application behavior, validation coverage, and operational risk</span></strong><span>.</span></p><p><span>The platform should help engineering teams answer four fundamental questions:</span></p><ol start="1"><li><p><strong><span>What needs to be validated?</span></strong></p></li><li><p><strong><span>Why does it need to be validated?</span></strong></p></li><li><p><strong><span>Do we have the capabilities and resources to validate it?</span></strong></p></li><li><p><strong><span>What evidence supports our confidence in the result?</span></strong></p></li></ol><h2><span>Measuring Success</span></h2><p><span>The platform's success should be evaluated through improvements in:</span></p><ul><li><p><span>Visibility into validation coverage and uncovered risk.</span></p></li><li><p><span>Accuracy and explainability of change-impact analysis.</span></p></li><li><p><span>Ability to prioritize validation using observed application behavior.</span></p></li><li><p><span>Reproducibility of complex validation scenarios.</span></p></li><li><p><span>Time required to diagnose validation failures.</span></p></li><li><p><span>Engineering effort required to establish and maintain validation workflows.</span></p></li><li><p><span>Confidence in software promotion and release decisions.</span></p></li></ul><p><span>The ultimate measure of success is not the number of tests executed or the number of tools integrated.</span></p><p><strong><span>It is the ability to make better software delivery decisions with less unnecessary engineering effort and stronger supporting evidence.</span></strong></p></body></html><!--EndFragment-->
-</body>
-</html>
+These capabilities are complementary, not mandatory dependencies. Each should remain useful independently.
+
+## What Success Looks Like
+
+Imagine a developer submits a pull request.
+
+Instead of CI simply running a static collection of tests, Forge can eventually answer:
+
+### What changed?
+
+Three application components and two shared dependencies were modified.
+
+### What could be affected?
+
+Seven business capabilities are potentially impacted, including two indirectly affected workflows.
+
+### What do users actually exercise?
+
+Production evidence identifies heavily used application paths, operational characteristics, and usage patterns.
+
+### What validation exists?
+
+Thirty-four tests provide validation across six of the seven potentially affected business capabilities.
+
+### What's missing?
+
+One business-critical path lacks automated validation coverage.
+
+### What should execute?
+
+Forge produces a selected validation plan with an explanation for each included test, relevant exclusions, and identified coverage gaps.
+
+### What happened?
+
+Shipweard provides correlated execution and system evidence, connecting test actions to application and infrastructure behavior.
+
+### How is this presented?
+
+Forge's graphical interface makes relationships between application capabilities, changes, usage, validation, and evidence visible.
+
+Engineers should not need to reconstruct these relationships manually across repositories, test reports, CI pipelines, and observability platforms.
+
+## Guiding Principles
+
+### 1. Evidence Over Assumptions
+
+Validation priorities should be informed by observable system behavior, source changes, operational risk, and historical evidence.
+
+Application usage should be measured rather than assumed.
+
+However, usage frequency alone does not determine importance. Rarely executed but business-critical operations must remain visible in the validation strategy.
+
+### 2. Test Selection Is Not Test Reduction
+
+The objective is better-informed validation, not necessarily shorter execution times.
+
+Evidence may indicate that additional testing is necessary, that coverage is insufficient, or that a build should not advance.
+
+Performance improvements are beneficial, but confidence and risk visibility remain the primary objectives.
+
+### 3. Explainable Decisions
+
+Forge must be able to explain why validation was selected, why other validation was excluded, and what uncertainty remains.
+
+Test selection should never become an opaque decision that engineering teams cannot inspect or challenge.
+
+### 4. Independent Capabilities
+
+Forge, Shipweard, Atticus, and Tun must remain independently useful.
+
+Integration should improve the validation experience without forcing teams to adopt the entire ecosystem.
+
+### 5. Progressive Complexity
+
+Simple workflows should remain simple.
+
+A developer executing a small test suite should not need to understand resource allocation, dependency simulation, or distributed observability.
+
+Advanced capabilities should become available as validation requirements evolve.
+
+Adding a capability must remove more complexity than it introduces.
+
+### 6. Traceability and Coverage
+
+Validation should be linked to application capabilities, components, requirements, changes, executions, and supporting evidence.
+
+Coverage should represent what is understood and validated, not merely the number of tests executed or lines of code exercised.
+
+### 7. Reproducibility and Usability
+
+A successful validation workflow should be demonstrable, documented, and reproducible by someone other than its author.
+
+The platform should reduce the effort required to establish, execute, diagnose, and maintain meaningful validation.
+
+## Long-Term Objective
+
+Transform software validation from a largely static collection of tests into an **evidence-driven process that continuously connects software changes, real-world application behavior, validation coverage, and operational risk**.
+
+The platform should help engineering teams answer four fundamental questions:
+1. **What needs to be validated?**
+2. **Why does it need to be validated?**
+3. **Do we have the capabilities and resources to validate it?**
+4. **What evidence supports our confidence in the result?**
+
+## Measuring Success
+
+The platform's success should be evaluated through improvements in:
+* Visibility into validation coverage and uncovered risk.
+* Accuracy and explainability of change-impact analysis.
+* Ability to prioritize validation using observed application behavior.
+* Reproducibility of complex validation scenarios.
+* Time required to diagnose validation failures.
+* Engineering effort required to establish and maintain validation workflows.
+* Confidence in software promotion and release decisions.
+
+The ultimate measure of success is not the number of tests executed or the number of tools integrated.
+
+**It is the ability to make better software delivery decisions with less unnecessary engineering effort and stronger supporting evidence.**
