@@ -10,3 +10,16 @@ Integrations | How does it interact with other products?
 Independent Operation | What happens when dependencies aren't available?
 MVP and Evolution | What exists now, what's next, what's envisioned?
 Open Decisions | What hasn't been resolved?
+
+
+The responsibilities table for all four products.
+
+Explicit ownership boundaries.
+
+Shared architectural principles.
+
+Cross-product evidence and feedback flows.
+
+Independent operation and graceful degradation.
+
+Links to the individual product pages.
