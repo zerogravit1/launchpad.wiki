@@ -14,4 +14,4 @@
 - [Architecture Decisions](https://github.com/zerogravit1/launchpad/wiki/Architecture-Decisions-%E2%80%90-Decisions-and-rationale)
 
 ### Future Concepts
-- [Launchpad](https://github.com/zerogravit1/launchpad/wiki)
+- Launchpad (Deferred - no active product scope)
